@@ -1,5 +1,24 @@
 [
   {
+    "id": "personal-knowledge-management-hub-reddit-17",
+    "title": "r/ChatGPT Productivity & Prompt Workflows",
+    "platform": "Reddit",
+    "category": "ChatGPT",
+    "memberCount": "6,500,000+ members",
+    "description": "Using custom GPTs, automated task generation, and prompt chains to supercharge personal productivity.",
+    "joinUrl": "https://www.reddit.com/r/ChatGPT/",
+    "tags": [
+      "chatgpt",
+      "automation",
+      "prompts",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "personal-knowledge-management-hub-forum-16",
     "title": "Hacker News Productivity & Systems",
     "platform": "Forum",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -776,24 +795,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "personal-knowledge-management-hub-reddit-17",
-    "title": "r/ChatGPT Productivity & Prompt Workflows",
-    "platform": "Reddit",
-    "category": "ChatGPT",
-    "memberCount": "6,500,000+ members",
-    "description": "Using custom GPTs, automated task generation, and prompt chains to supercharge personal productivity.",
-    "joinUrl": "https://www.reddit.com/r/ChatGPT/",
-    "tags": [
-      "chatgpt",
-      "automation",
-      "prompts",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "personal-knowledge-management-hub-reddit-18",
