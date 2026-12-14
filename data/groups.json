@@ -1,5 +1,24 @@
 [
   {
+    "id": "personal-knowledge-management-hub-reddit-18",
+    "title": "r/PromptEngineering Knowledge Structuring",
+    "platform": "Reddit",
+    "category": "Prompting",
+    "memberCount": "140,000+ members",
+    "description": "Prompting techniques for synthesising lengthy meeting notes, formatting tables, and database extraction.",
+    "joinUrl": "https://www.reddit.com/r/PromptEngineering/",
+    "tags": [
+      "prompting",
+      "summarization",
+      "tables",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "personal-knowledge-management-hub-reddit-17",
     "title": "r/ChatGPT Productivity & Prompt Workflows",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -795,24 +814,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "personal-knowledge-management-hub-reddit-18",
-    "title": "r/PromptEngineering Knowledge Structuring",
-    "platform": "Reddit",
-    "category": "Prompting",
-    "memberCount": "140,000+ members",
-    "description": "Prompting techniques for synthesising lengthy meeting notes, formatting tables, and database extraction.",
-    "joinUrl": "https://www.reddit.com/r/PromptEngineering/",
-    "tags": [
-      "prompting",
-      "summarization",
-      "tables",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "personal-knowledge-management-hub-discord-19",
