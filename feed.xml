@@ -4,10 +4,17 @@
     <title>Personal Knowledge Management Hub</title>
     <link>https://pkm-obsidian-second-brain-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:06:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:24:55 GMT</lastBuildDate>
     <atom:link href="https://pkm-obsidian-second-brain-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: Python Developers Official Discord (Discord)</title>
+      <link>https://discord.gg/python</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/#personal-knowledge-management-hub-discord-22-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:24:55 GMT</pubDate>
+      <description>Newly verified community added to Personal Knowledge Management Hub: Real-time support with Python scripting, Notion SDK integrations, and automated schedulers.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Python Scripts for Notion Automation (Telegram)</title>
       <link>https://t.me/python_scripts</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/#personal-knowledge-management-hub-telegram-21-2026-12-22</guid>
@@ -173,13 +180,6 @@
       <link>https://www.reddit.com/r/linux/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/#pkm-obsidian-second-brain-hub-reddit-20261011-1-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 07:23:09 GMT</pubDate>
-      <description>Newly verified community added to Personal Knowledge Management Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/linux Open Source OS (Reddit)</title>
-      <link>https://www.reddit.com/r/linux/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/#pkm-obsidian-second-brain-hub-reddit-20261011-1-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 06:28:27 GMT</pubDate>
       <description>Newly verified community added to Personal Knowledge Management Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
     </item>
   </channel>
