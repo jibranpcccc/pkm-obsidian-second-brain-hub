@@ -1,5 +1,23 @@
 [
   {
+    "id": "personal-knowledge-management-hub-telegram-23",
+    "title": "Web Developers Hub Telegram",
+    "platform": "Telegram",
+    "category": "Web Dev",
+    "memberCount": "48,000+ members",
+    "description": "Curated web developer news, browser productivity extensions, and workflow tips.",
+    "joinUrl": "https://t.me/webdev_hub",
+    "tags": [
+      "telegram",
+      "webdev",
+      "productivity"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "personal-knowledge-management-hub-discord-22",
     "title": "Python Developers Official Discord",
     "platform": "Discord",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -890,23 +908,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "personal-knowledge-management-hub-telegram-23",
-    "title": "Web Developers Hub Telegram",
-    "platform": "Telegram",
-    "category": "Web Dev",
-    "memberCount": "48,000+ members",
-    "description": "Curated web developer news, browser productivity extensions, and workflow tips.",
-    "joinUrl": "https://t.me/webdev_hub",
-    "tags": [
-      "telegram",
-      "webdev",
-      "productivity"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "personal-knowledge-management-hub-discord-24",
