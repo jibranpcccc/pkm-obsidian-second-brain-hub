@@ -1,5 +1,24 @@
 [
   {
+    "id": "personal-knowledge-management-hub-telegram-25",
+    "title": "TechCrunch Productivity SaaS Releases",
+    "platform": "Telegram",
+    "category": "News",
+    "memberCount": "65,000+ members",
+    "description": "Updates on enterprise collaboration platforms, AI copilot launches, and workplace software.",
+    "joinUrl": "https://t.me/techcrunch",
+    "tags": [
+      "telegram",
+      "saas",
+      "collaboration",
+      "news"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "personal-knowledge-management-hub-discord-24",
     "title": "Tech Community Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -927,24 +946,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "personal-knowledge-management-hub-telegram-25",
-    "title": "TechCrunch Productivity SaaS Releases",
-    "platform": "Telegram",
-    "category": "News",
-    "memberCount": "65,000+ members",
-    "description": "Updates on enterprise collaboration platforms, AI copilot launches, and workplace software.",
-    "joinUrl": "https://t.me/techcrunch",
-    "tags": [
-      "telegram",
-      "saas",
-      "collaboration",
-      "news"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "personal-knowledge-management-hub-reddit-26",

@@ -4,10 +4,17 @@
     <title>Personal Knowledge Management Hub</title>
     <link>https://pkm-obsidian-second-brain-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:42:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:56:26 GMT</lastBuildDate>
     <atom:link href="https://pkm-obsidian-second-brain-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: TechCrunch Productivity SaaS Releases (Telegram)</title>
+      <link>https://t.me/techcrunch</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/#personal-knowledge-management-hub-telegram-25-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:56:26 GMT</pubDate>
+      <description>Newly verified community added to Personal Knowledge Management Hub: Updates on enterprise collaboration platforms, AI copilot launches, and workplace software.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Tech Community Discord (Discord)</title>
       <link>https://discord.gg/tech</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/#personal-knowledge-management-hub-discord-24-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/#personal-knowledge-management-hub-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:26:22 GMT</pubDate>
       <description>Newly verified community added to Personal Knowledge Management Hub: The premier community for Notion power users: Formula 2.0, relational databases, rollups, and dashboard design.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/linux Open Source OS (Reddit)</title>
-      <link>https://www.reddit.com/r/linux/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/#pkm-obsidian-second-brain-hub-reddit-20261011-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:05:24 GMT</pubDate>
-      <description>Newly verified community added to Personal Knowledge Management Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
     </item>
   </channel>
 </rss>
