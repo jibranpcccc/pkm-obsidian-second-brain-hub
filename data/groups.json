@@ -1,5 +1,24 @@
 [
   {
+    "id": "personal-knowledge-management-hub-reddit-26",
+    "title": "r/freelance Client Portals & Invoicing",
+    "platform": "Reddit",
+    "category": "Freelancing",
+    "memberCount": "440,000+ members",
+    "description": "Independent consultants using Notion and Airtable for client onboarding, contracts, and invoicing.",
+    "joinUrl": "https://www.reddit.com/r/freelance/",
+    "tags": [
+      "freelance",
+      "onboarding",
+      "contracts",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "personal-knowledge-management-hub-telegram-25",
     "title": "TechCrunch Productivity SaaS Releases",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -946,24 +965,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "personal-knowledge-management-hub-reddit-26",
-    "title": "r/freelance Client Portals & Invoicing",
-    "platform": "Reddit",
-    "category": "Freelancing",
-    "memberCount": "440,000+ members",
-    "description": "Independent consultants using Notion and Airtable for client onboarding, contracts, and invoicing.",
-    "joinUrl": "https://www.reddit.com/r/freelance/",
-    "tags": [
-      "freelance",
-      "onboarding",
-      "contracts",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "personal-knowledge-management-hub-reddit-27",
